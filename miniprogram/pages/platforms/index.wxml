@@ -1,1 +1,15 @@
-<view class="page"><view wx:if="{{loading}}" class="loading">正在加载…</view><view wx:elif="{{error}}" class="error">{{error}}<button hover-class="button-hover" hover-stay-time="100" class="button secondary" bindtap="load">重试</button></view><block wx:else><view class="eyebrow">PLATFORM ENTRANCE</view><view class="title">平台入口</view><view class="subtitle">进入现有平台，使用相关服务。</view><view wx:for="{{config.platforms}}" wx:key="id" class="card platform"><view class="platform-symbol">{{item.id==='geo'?'GEO':'漫剧'}}</view><view class="section-title">{{item.name}}</view><view class="subtitle">{{item.description}}</view><button hover-class="button-hover" hover-stay-time="100" class="button" style="margin-top:30rpx" data-id="{{item.id}}" bindtap="open">{{item.mobileUrl||item.url?'进入平台 →':'咨询平台使用方式 →'}}</button><button hover-class="button-hover" hover-stay-time="100" wx:if="{{item.mobileUrl||item.url}}" class="button secondary" style="margin-top:16rpx" data-id="{{item.id}}" bindtap="copy">复制平台链接</button><view class="small-note">{{item.mobileUrl||item.url?'将打开原平台，需使用平台账号登录；电脑端页面在手机上可能不便操作。':'入口待配置，可先联系公司了解。'}}</view></view><view class="notice">平台账号与使用问题，可联系公司协助。</view><button hover-class="button-hover" hover-stay-time="100" class="button secondary" bindtap="contact">联系协助</button></block></view>
+<view class="page platform-page">
+  <view wx:if="{{loading}}" class="loading">正在加载…</view>
+  <view wx:elif="{{error}}" class="error">{{error}}<button class="button secondary" hover-class="button-hover" bindtap="load">重试</button></view>
+  <block wx:else>
+    <view class="eyebrow">DIGITAL TOOLS</view><view class="title">创作与增长工具</view><view class="subtitle">连接内容创作与品牌增长。</view>
+    <view class="platform-list"><view wx:for="{{config.platforms}}" wx:key="id" class="platform-card">
+      <view class="platform-heading"><view class="tool-mark {{item.id==='geo'?'tool-geo':'tool-drama'}}"><view class="tool-glyph {{item.id==='geo'?'glyph-search':'glyph-film'}}"/></view><view class="platform-identity"><view class="platform-name">{{item.name}}</view><view class="platform-subtitle">{{item.subtitle}}</view></view></view>
+      <view class="platform-description">{{item.description}}</view>
+      <view class="platform-actions"><button class="button platform-open" hover-class="button-hover" data-id="{{item.id}}" bindtap="open">{{item.mobileUrl||item.url?'进入平台 ↗':'咨询使用方式 ↗'}}</button><button wx:if="{{item.mobileUrl||item.url}}" class="copy-link" hover-class="button-hover" data-id="{{item.id}}" bindtap="copy">复制链接</button></view>
+      <view wx:if="{{!item.mobileUrl && !item.url}}" class="platform-pending">入口待配置，可先联系公司了解。</view>
+    </view></view>
+    <view wx:if="{{!config.platforms.length}}" class="empty">平台入口正在准备中，可联系公司了解。</view>
+    <view class="platform-help"><view class="help-title">使用前，请了解</view><view class="help-copy">将进入原平台，需使用平台账号登录。部分平台主要面向电脑端，手机上可能不便操作。</view><view class="help-footer"><text>账号或使用遇到问题？</text><button class="copy-link" hover-class="button-hover" bindtap="contact">联系协助 ↗</button></view></view>
+  </block>
+</view>
