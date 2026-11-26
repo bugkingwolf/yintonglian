@@ -1,1 +1,53 @@
-{"pages":["pages/home/index","pages/cases/index","pages/platforms/index","pages/about/index","pages/detail/index","pages/web/index","pages/member/index"],"window":{"navigationBarTitleText":"银通联","navigationBarBackgroundColor":"#faf8f3","navigationBarTextStyle":"black","backgroundColor":"#faf8f3","enablePullDownRefresh":true},"tabBar":{"color":"#777970","selectedColor":"#9a712d","backgroundColor":"#ffffff","borderStyle":"white","list":[{"pagePath":"pages/home/index","text":"首页"},{"pagePath":"pages/cases/index","text":"业务与案例"},{"pagePath":"pages/platforms/index","text":"平台入口"},{"pagePath":"pages/about/index","text":"关于我们"}]},"sitemapLocation":"sitemap.json","style":"v2","lazyCodeLoading":"requiredComponents"}
+{
+  "pages": [
+    "pages/home/index",
+    "pages/cases/index",
+    "pages/platforms/index",
+    "pages/about/index",
+    "pages/detail/index",
+    "pages/web/index",
+    "pages/member/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "银通联",
+    "navigationBarBackgroundColor": "#faf8f3",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#faf8f3",
+    "enablePullDownRefresh": true
+  },
+  "tabBar": {
+    "color": "#777970",
+    "selectedColor": "#89601f",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "assets/tabbar/home.png",
+        "selectedIconPath": "assets/tabbar/home-active.png"
+      },
+      {
+        "pagePath": "pages/cases/index",
+        "text": "业务案例",
+        "iconPath": "assets/tabbar/cases.png",
+        "selectedIconPath": "assets/tabbar/cases-active.png"
+      },
+      {
+        "pagePath": "pages/platforms/index",
+        "text": "平台入口",
+        "iconPath": "assets/tabbar/platforms.png",
+        "selectedIconPath": "assets/tabbar/platforms-active.png"
+      },
+      {
+        "pagePath": "pages/about/index",
+        "text": "关于我们",
+        "iconPath": "assets/tabbar/about.png",
+        "selectedIconPath": "assets/tabbar/about-active.png"
+      }
+    ]
+  },
+  "sitemapLocation": "sitemap.json",
+  "style": "v2",
+  "lazyCodeLoading": "requiredComponents"
+}

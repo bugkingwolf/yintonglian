@@ -2,3 +2,5 @@
 .member-hero{display:grid;grid-template-columns:230rpx minmax(0,1fr)}.member-portrait,.portrait-placeholder{height:300rpx;width:230rpx}.member-heading{padding:30rpx 24rpx;align-self:center}.member-name{font-size:48rpx}.member-company{font-size:23rpx;line-height:1.6}.member-role{font-size:24rpx}
 
 .share-cover-canvas{position:fixed;left:-2000px;top:0;width:600px;height:480px;pointer-events:none}
+
+.member-hero{border-radius:28rpx;box-shadow:0 10rpx 30rpx rgba(67,52,24,.05)}.member-actions{border-radius:28rpx 28rpx 0 0;border-top-color:#f0e8d9;box-shadow:0 -8rpx 30rpx rgba(67,52,24,.04)}.qr-block image{border-radius:20rpx}
